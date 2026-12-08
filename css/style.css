@@ -133,6 +133,8 @@ li:nth-child(3n - 1)::marker {
 }
 
 .annot-line {
-    background: #f3f3f3; padding: 8px 12px;
-    border-left: 3px solid #aaa; font-size: 15px;
+    background: #f3f3f3; 
+    padding: 8px 12px;
+    border-left: 3px solid #aaa; 
+    font-size: 15px;
 }
